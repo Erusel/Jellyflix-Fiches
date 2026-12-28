@@ -1,0 +1,11 @@
+{
+  "name": "Jellyflix Fiches",
+  "key": "fiches",
+  "assembly": "Jellyflix.Fiches",
+  "guid": "3bce02cc-1112-417f-bc36-d47f9a754f7f",
+  "owner": "Erusel",
+  "category": "General",
+  "overview": "Fiche en fenêtre, aperçu au survol et pastilles qualité",
+  "description": "Fiche d'un film / d'une série en fenêtre par-dessus la page, aperçu agrandi au survol des affiches (avec bande-annonce) et pastilles qualité (4K, HDR, Dolby Atmos, langues…) sur les pages de détails. Nécessite Jellyflix Core.",
+  "order": 40
+}
